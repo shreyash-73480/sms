@@ -1,0 +1,14 @@
+{
+  "name": "sms-corporate-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node build-worker.mjs && node test.mjs",
+    "build": "node build-worker.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
